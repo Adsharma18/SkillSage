@@ -1,0 +1,83 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: black;
+  height: 64px;             /* Larger, modern navbar height */
+  padding: 0 32px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  height: 50px;             /* Make logo image larger for clarity */
+  width: auto;              /* Preserves natural aspect ratio */
+}
+
+.logo-text {
+  color: #fff;
+  font-size: 1.45rem;       /* Larger font for brand impact */
+  font-weight: bold;
+  margin-left: 10px;
+  letter-spacing: 1.5px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 44px;                /* Equally spaced links, adjust for new size */
+  margin-left: auto;
+  margin-right: 18px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.08rem;       /* Slightly larger link text for legibility */
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #bca3cc;
+}
+
+.login-btn {
+  background: #927397;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  padding: 11px 34px;       /* More padding for a bigger button look */
+  font-size: 1.09rem;
+  cursor: pointer;
+  height: 44px;
+  transition: background 0.2s;
+}
+.login-btn:hover {
+  background: #7e6380;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 700px) {
+  .navbar {
+    padding: 0 8px;
+    height: 50px;
+  }
+  .logo-image {
+    height: 28px;
+  }
+  .logo-text {
+    font-size: 1.01rem;
+  }
+  .navbar-links {
+    gap: 18px;
+    margin-right: 8px;
+  }
+  .login-btn {
+    padding: 6px 18px;
+    font-size: 0.91rem;
+    height: 30px;
+  }
+}

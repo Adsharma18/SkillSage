@@ -1,0 +1,66 @@
+.app-root {
+  background: #0d0d0d;
+  min-height: 100vh;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: 38px;
+  background: #19191a;
+}
+
+.hero-text {
+  flex: 1;
+  padding-left: 48px;
+}
+
+.hero-text h1 {
+  color: #fff;
+  font-size: 2.7rem;
+  font-weight: 500;
+  line-height: 130%;
+}
+
+.hero-accent {
+  color: #a163e6;
+  font-weight: 700;
+}
+
+.hero-buttons {
+  margin-top: 22px;
+  display: flex;
+  gap: 15px;
+}
+
+.get-started {
+  background: #927397;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.sign-up {
+  background: #fff;
+  color: #0d0d0d;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 330px;
+  height: auto;
+  border-radius: 20px;
+}
+

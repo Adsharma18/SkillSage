@@ -1,0 +1,25 @@
+/* Reset + global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000; /* black background */
+  color: #fff; /* white text */
+  line-height: 1.6;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links default style */
+a {
+  text-decoration: none;
+  color: inherit;
+}

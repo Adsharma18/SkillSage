@@ -1,0 +1,148 @@
+.howitworks {
+  width: 100vw;
+  max-width: 100vw;
+  min-width: 100vw;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 3.5rem 0 2.2rem 0;
+  margin: 0;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.howitworks h2 {
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  margin-bottom: 1.7rem;
+}
+
+.howitworks-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2.2rem;
+  width: 100%;
+  max-width: 100vw;
+  justify-content: center;
+  align-items: stretch;
+  margin: 0 auto;
+  margin-top: 2.3rem;
+  padding: 0 2vw;
+  box-sizing: border-box;
+}
+
+.howitworks-step {
+  background: #19191a;
+  padding: 2.2rem 1.1rem 1.4rem 1.1rem;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(168, 85, 247, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.howitworks-step:hover {
+  transform: scale(1.04) translateY(-3px);
+  box-shadow: 0 8px 28px rgba(168, 85, 247, 0.16);
+}
+
+
+
+.step-icon-wrap img {
+  width: 100%;
+  height: 70%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.howitworks-step p {
+  color: #fafbfc;
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+  margin-top: 0.6rem;
+  text-align: center;
+}
+
+/* Arrows: space and color if you use SVGs between cards */
+.arrow {
+  min-width: 56px;
+  margin: 0 8px;
+  flex-shrink: 0;
+  vertical-align: middle; /* For SVG inline */
+}
+
+@media (max-width: 900px) {
+  .howitworks-steps {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.2rem;
+    padding: 0 4vw;
+  }
+  .step-icon-wrap {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 0.8rem;
+  }
+  .step-icon-wrap img {
+    width: 50px;
+    height: 50px;
+  }
+  .howitworks-step p {
+    font-size: 24px;
+  }
+  .howitworks h2 {
+    font-size: 32px;
+  }
+}
+.howitworks-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;          /* Consistent spacing between all elements */
+  margin-top: 2.3rem;
+  padding: 0 2vw;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.howitworks-step {
+  background: #19191a;
+  border-radius: 18px;
+  padding: 2.2rem 1.8rem 1.4rem 1.8rem;
+  max-width: 320px;
+  min-width: 240px;
+  flex: 1 1 240px;
+  box-shadow: 0 4px 18px rgba(168, 85, 247, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.arrow {
+  min-width: 80px;
+  height: 24px;
+  flex-shrink: 0;
+  margin: 0 12px;     /* Extra margin for visual balance */
+}
+
+/* Responsive: Stack cards, hide arrows */
+@media (max-width: 900px) {
+  .howitworks-steps {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  .arrow {
+    display: none;
+  }
+  .howitworks-step {
+    max-width: 92vw;
+    margin: 0 auto;
+  }
+}
+
